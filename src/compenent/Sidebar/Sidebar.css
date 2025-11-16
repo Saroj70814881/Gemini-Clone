@@ -1,0 +1,117 @@
+.sidebar {
+  width: 200px;
+  height: 100vh;
+  background-color: gray;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 10px;
+  box-sizing: border-box;
+     
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.menu {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.new-chat {
+  display: flex;
+  align-items: center;
+  background-color: #2d2d2d;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.new-chat:hover {
+  background-color: #3a3a3a;
+}
+
+.new-chat img {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.new-chat + p {
+  margin: 10px 0 0 5px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.recent {
+  margin-top: 30px;
+}
+
+.recent-title {
+  font-size: 12px;
+  color: black;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.recent-entry {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.recent-entry:hover {
+  background-color: #333;
+}
+
+.recent-entry img {
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+}
+
+.recent-entry p {
+  font-size: 14px;
+  color: #ddd;
+}
+
+.bottom {
+  margin-top: auto;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+}
+
+.bottom-item {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.bottom-item:hover {
+  background-color: #333;
+}
+
+.bottom-item img {
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+}
+
+.bottom-item p {
+  font-size: 14px;
+  color: #ddd;
+}
